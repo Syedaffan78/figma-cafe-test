@@ -941,6 +941,208 @@ img {
   color: var(--accent-red);
 }
 
+/* =========================================================
+   AWWWARDS SCROLL & MICRO-INTERACTION LAYER (GPU-ONLY)
+   ========================================================= */
+
+/* Short Cup Loader */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: var(--bg-cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  pointer-events: none;
+  will-change: transform, opacity;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+}
+
+.page-loader.is-done {
+  opacity: 0;
+  transform: translateY(-24px);
+}
+
+.page-loader__cup {
+  position: relative;
+  width: 84px;
+  height: 84px;
+}
+
+.page-loader__cup img {
+  position: absolute;
+  max-width: none;
+}
+
+.page-loader__wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--ink-espresso);
+  letter-spacing: -0.4px;
+}
+
+/* Page Transition Curtain */
+.page-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  background-color: var(--accent-red);
+  transform: translateY(100%);
+  pointer-events: none;
+  will-change: transform;
+  transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.page-curtain.is-entering {
+  transform: translateY(0%);
+}
+
+.page-curtain.is-leaving {
+  transform: translateY(-100%);
+}
+
+/* Custom Desktop Cursor (warm espresso + berry) */
+.custom-cursor-dot,
+.custom-cursor-ring {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .has-custom-cursor,
+  .has-custom-cursor a,
+  .has-custom-cursor button {
+    cursor: none;
+  }
+
+  .custom-cursor-dot {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--accent-red);
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate3d(-100px, -100px, 0);
+    will-change: transform, opacity;
+    transition: opacity 0.2s ease, transform 0.08s linear;
+  }
+
+  .custom-cursor-ring {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(184, 41, 47, 0.55);
+    pointer-events: none;
+    z-index: 9997;
+    transform: translate3d(-100px, -100px, 0);
+    will-change: transform, opacity;
+    transition: width 0.22s ease, height 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+  }
+
+  .custom-cursor-ring.is-hovering {
+    width: 52px;
+    height: 52px;
+    border-color: var(--accent-red);
+    background-color: rgba(184, 41, 47, 0.08);
+  }
+}
+
+/* Floating Sticker (always-on gentle float) */
+.hero-sticker {
+  will-change: transform;
+  animation: stickerFloat 4.2s ease-in-out infinite;
+}
+
+@keyframes stickerFloat {
+  0%, 100% {
+    transform: rotate(10deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(13deg) translate3d(0, -8px, 0);
+  }
+}
+
+/* Image Hover Zoom & Clip-Path Reveal */
+.img-zoom-wrap {
+  overflow: hidden;
+  will-change: transform, opacity, clip-path;
+}
+
+.img-zoom-wrap img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.img-zoom-wrap:hover img,
+.fav-card:hover .img-zoom-wrap img {
+  transform: scale(1.06);
+}
+
+/* Line-by-line split text mask */
+.split-line-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.split-line-inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Horizontal-scroll House Favourites (Desktop) */
+.favourites-section {
+  overflow: hidden;
+}
+
+.favourites-track {
+  will-change: transform;
+}
+
+/* Magnetic elements */
+[data-magnetic] {
+  will-change: transform;
+}
+
+/* Reduced Motion: disable all motion cleanly */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .page-loader,
+  .page-curtain,
+  .custom-cursor-dot,
+  .custom-cursor-ring {
+    display: none !important;
+  }
+
+  .coffee-cup-anim,
+  .vapour-left,
+  .vapour-center,
+  .vapour-right,
+  .l-vap-l,
+  .l-vap-c,
+  .l-vap-r,
+  .hero-sticker {
+    animation: none !important;
+  }
+
+  .img-zoom-wrap img {
+    transition: none !important;
+  }
+}
+
 /* Responsive */
 @media (max-width: 1120px) {
   .site-nav,

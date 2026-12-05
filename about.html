@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Roast &amp; Crumb · About</title>
+    <link rel="icon" type="image/svg+xml" href="assets/svg/cup-backdrop.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,6 +14,19 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div id="page-loader" class="page-loader" aria-hidden="true">
+      <div class="page-loader__cup">
+        <img src="assets/svg/cup-backdrop.svg" alt="" style="left:6px;top:12px;width:72px;height:72px;" />
+        <img src="assets/svg/coffee-cup-brew.svg" alt="" style="left:16px;top:30px;width:54px;height:46px;" />
+        <img src="assets/svg/coffee-crema-sheen.svg" alt="" style="left:32px;top:42px;width:18px;height:3.5px;" />
+        <img src="assets/svg/vapour-left.svg" alt="" class="vapour-left" style="left:28px;top:10px;width:8px;height:20px;" />
+        <img src="assets/svg/vapour-center.svg" alt="" class="vapour-center" style="left:36px;top:6px;width:10px;height:24px;" />
+        <img src="assets/svg/vapour-right.svg" alt="" class="vapour-right" style="left:45px;top:11px;width:8px;height:18px;" />
+      </div>
+      <p class="page-loader__wordmark">Roast &amp; Crumb</p>
+    </div>
+    <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+
     <header class="site-nav">
       <a href="index.html" class="brand-wordmark" aria-label="Roast & Crumb Home">
         <span class="coffee-cup-anim" aria-hidden="true">
@@ -34,66 +48,66 @@
         <a href="login.html">Sign In</a>
       </nav>
 
-      <a href="contact.html#visit" class="btn-primary btn-nav-cta">
+      <a href="contact.html#visit" class="btn-primary btn-nav-cta" data-magnetic>
         Find your happy place  ↗
       </a>
     </header>
 
-    <!-- Story Hero -->
     <section class="centered-hero" style="padding-top: 56px; padding-bottom: 56px;">
-      <p class="eyebrow">HELLO, WE’RE ROAST &amp; CRUMB</p>
-      <h1 class="display-h1" style="font-size: 70px; line-height: 1.12;">
+      <p class="eyebrow" data-reveal>HELLO, WE’RE ROAST &amp; CRUMB</p>
+      <h1 class="display-h1" style="font-size: 70px; line-height: 1.12;" data-split-lines>
         A small café.<br />A big warm welcome.
       </h1>
-      <p class="lead-copy">
+      <p class="lead-copy" data-reveal>
         A love letter to good coffee, fresh bakes, and the people who make a place.
       </p>
-      <img
-        src="assets/img/inside-sunlit-cafe.png"
-        alt="Inside our sunlit cafe"
-        class="about-hero-img"
-      />
+      <div class="img-zoom-wrap" style="width:100%;max-width:1200px;border-radius:100px;" data-clip-reveal>
+        <img
+          src="assets/img/inside-sunlit-cafe.png"
+          alt="Inside our sunlit cafe"
+          class="about-hero-img"
+          data-parallax="0.1"
+        />
+      </div>
     </section>
 
-    <!-- Our Beginning -->
     <section
       class="section-inner"
       style="display: flex; align-items: flex-start; gap: 100px; flex-wrap: wrap; padding-top: 80px; padding-bottom: 80px;"
     >
       <div style="width: 470px; max-width: 100%; display: flex; flex-direction: column; gap: 20px;">
-        <p class="eyebrow">IT STARTED WITH A SIMPLE IDEA</p>
-        <h2 class="display-h2" style="font-size: 48px;">
+        <p class="eyebrow" data-reveal>IT STARTED WITH A SIMPLE IDEA</p>
+        <h2 class="display-h2" style="font-size: 48px;" data-split-lines>
           Make something<br />good. Share it<br />with people.
         </h2>
       </div>
       <div style="width: 610px; max-width: 100%; display: flex; flex-direction: column; gap: 24px;">
-        <p class="promise-title">
+        <p class="promise-title" data-reveal>
           Some of the best moments happen around a table.
         </p>
-        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;">
+        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;" data-reveal>
           A catch-up that turns into an afternoon. A quiet coffee before the day
           begins. The first bite of a croissant that leaves crumbs everywhere. We
           wanted to make a place for all of it.
         </p>
-        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;">
+        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;" data-reveal>
           That’s Roast &amp; Crumb. A neighbourhood café built on a simple belief:
           when you care about the little things, people can taste the difference.
         </p>
-        <p style="font-weight: 700; font-size: 17px; line-height: 1.6; color: var(--accent-red);">
+        <p style="font-weight: 700; font-size: 17px; line-height: 1.6; color: var(--accent-red);" data-reveal>
           So we take our coffee seriously. Ourselves? Not so much.
         </p>
       </div>
     </section>
 
-    <!-- Our Values -->
     <section class="band-blush">
       <div class="section-inner" style="display: flex; flex-direction: column; gap: 32px;">
-        <p class="eyebrow">WHAT WE’RE MADE OF</p>
-        <h2 class="display-h2" style="font-size: 42px;">
+        <p class="eyebrow" data-reveal>WHAT WE’RE MADE OF</p>
+        <h2 class="display-h2" style="font-size: 42px;" data-split-lines>
           Good things don’t happen by accident.
         </h2>
         <div class="cards-3">
-          <div class="values-card">
+          <div class="values-card" data-reveal>
             <p class="values-card__num">01</p>
             <h3 class="fav-card__title">Care in every cup</h3>
             <p class="fav-card__desc" style="font-size: 15px; line-height: 1.6;">
@@ -101,7 +115,7 @@
               matters. No shortcuts. Just really good coffee.
             </p>
           </div>
-          <div class="values-card">
+          <div class="values-card" data-reveal>
             <p class="values-card__num">02</p>
             <h3 class="fav-card__title">Hands, not shortcuts</h3>
             <p class="fav-card__desc" style="font-size: 15px; line-height: 1.6;">
@@ -109,7 +123,7 @@
               The kind of food that feels like a hug.
             </p>
           </div>
-          <div class="values-card">
+          <div class="values-card" data-reveal>
             <p class="values-card__num">03</p>
             <h3 class="fav-card__title">A place for everyone</h3>
             <p class="fav-card__desc" style="font-size: 15px; line-height: 1.6;">
@@ -121,45 +135,46 @@
       </div>
     </section>
 
-    <!-- The Space -->
     <section class="section-inner story-split" style="padding-top: 80px; padding-bottom: 80px;">
-      <img
-        src="assets/img/moment-over-coffee.png"
-        alt="A moment over coffee"
-        class="story-photo"
-        style="height: 470px; border-radius: 120px;"
-      />
+      <div class="img-zoom-wrap" style="border-radius: 120px; flex-shrink: 0;" data-clip-reveal>
+        <img
+          src="assets/img/moment-over-coffee.png"
+          alt="A moment over coffee"
+          class="story-photo"
+          style="height: 470px; border-radius: 120px;"
+          data-parallax="0.12"
+        />
+      </div>
       <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 24px; max-width: 550px;">
-        <p class="eyebrow">MAKE YOURSELF AT HOME</p>
-        <h2 class="display-h2" style="font-size: 45px;">
+        <p class="eyebrow" data-reveal>MAKE YOURSELF AT HOME</p>
+        <h2 class="display-h2" style="font-size: 45px;" data-split-lines>
           Stay for a cup.<br />Stay for a chapter.
         </h2>
-        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;">
+        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;" data-reveal>
           Sunlight through the windows. Your favourite corner. Something lovely
           in the oven. We’ve made space for you to slow down, settle in, and
           enjoy the everyday.
         </p>
-        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;">
+        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;" data-reveal>
           Bring a book, bring your dog, bring your favourite person. We’ll put
           the kettle on.
         </p>
-        <a href="contact.html" class="btn-primary">Come on over  ↗</a>
+        <a href="contact.html" class="btn-primary" data-magnetic>Come on over  ↗</a>
       </div>
     </section>
 
-    <!-- Visit Banner -->
     <section class="band-red">
       <div class="band-red__inner">
         <div style="display: flex; flex-direction: column; gap: 18px;">
-          <p class="eyebrow" style="color: var(--bg-cream);">WE’D LOVE TO MEET YOU</p>
-          <h2 class="display-h2" style="color: var(--bg-cream); font-size: 48px;">
+          <p class="eyebrow" style="color: var(--bg-cream);" data-reveal>WE’D LOVE TO MEET YOU</p>
+          <h2 class="display-h2" style="color: var(--bg-cream); font-size: 48px;" data-split-lines>
             Your next happy place.
           </h2>
-          <p style="font-size: 16px; line-height: 1.6;">
+          <p style="font-size: 16px; line-height: 1.6;" data-reveal>
             The coffee’s on. The welcome’s always warm.
           </p>
         </div>
-        <a href="contact.html#visit" class="btn-light">Plan your visit  ↗</a>
+        <a href="contact.html#visit" class="btn-light" data-magnetic>Plan your visit  ↗</a>
       </div>
     </section>
 
@@ -200,6 +215,9 @@
       </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

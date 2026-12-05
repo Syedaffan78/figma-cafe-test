@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Roast &amp; Crumb · Sign In</title>
+    <link rel="icon" type="image/svg+xml" href="assets/svg/cup-backdrop.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,6 +14,19 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div id="page-loader" class="page-loader" aria-hidden="true">
+      <div class="page-loader__cup">
+        <img src="assets/svg/cup-backdrop.svg" alt="" style="left:6px;top:12px;width:72px;height:72px;" />
+        <img src="assets/svg/coffee-cup-brew.svg" alt="" style="left:16px;top:30px;width:54px;height:46px;" />
+        <img src="assets/svg/coffee-crema-sheen.svg" alt="" style="left:32px;top:42px;width:18px;height:3.5px;" />
+        <img src="assets/svg/vapour-left.svg" alt="" class="vapour-left" style="left:28px;top:10px;width:8px;height:20px;" />
+        <img src="assets/svg/vapour-center.svg" alt="" class="vapour-center" style="left:36px;top:6px;width:10px;height:24px;" />
+        <img src="assets/svg/vapour-right.svg" alt="" class="vapour-right" style="left:45px;top:11px;width:8px;height:18px;" />
+      </div>
+      <p class="page-loader__wordmark">Roast &amp; Crumb</p>
+    </div>
+    <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+
     <div class="login-viewport">
       <main class="login-phone-frame">
         <div class="login-brand-header">
@@ -24,11 +38,11 @@
             <img src="assets/svg/vapour-center.svg" alt="" class="l-vap-c" />
             <img src="assets/svg/vapour-right.svg" alt="" class="l-vap-r" />
           </div>
-          <h1 class="login-brand-title">Roast &amp; Crumb</h1>
-          <p class="login-brand-sub">Sign in to order ahead and collect rewards.</p>
+          <h1 class="login-brand-title" data-split-lines>Roast &amp; Crumb</h1>
+          <p class="login-brand-sub" data-reveal>Sign in to order ahead and collect rewards.</p>
         </div>
 
-        <form id="login-form" class="login-card">
+        <form id="login-form" class="login-card" data-reveal>
           <div class="form-field" style="gap: 8px;">
             <label for="login-email" class="form-label" style="font-weight: 600;">
               Email
@@ -68,14 +82,14 @@
             </a>
           </div>
 
-          <button type="submit" class="login-btn-signin">Sign In</button>
+          <button type="submit" class="login-btn-signin" data-magnetic>Sign In</button>
 
-          <a href="index.html" class="login-btn-guest">Continue as Guest</a>
+          <a href="index.html" class="login-btn-guest" data-magnetic>Continue as Guest</a>
 
           <p id="login-feedback" class="form-feedback" aria-live="polite"></p>
         </form>
 
-        <div style="display: flex; gap: 6px; font-size: 14px; line-height: 20px;">
+        <div style="display: flex; gap: 6px; font-size: 14px; line-height: 20px;" data-reveal>
           <span style="color: var(--ink-muted);">New to Roast &amp; Crumb?</span>
           <a href="contact.html" style="font-weight: 700; color: var(--accent-red);">
             Create account
@@ -84,6 +98,9 @@
       </main>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

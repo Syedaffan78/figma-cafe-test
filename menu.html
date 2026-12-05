@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Roast &amp; Crumb · Menu</title>
+    <link rel="icon" type="image/svg+xml" href="assets/svg/cup-backdrop.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,6 +14,19 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div id="page-loader" class="page-loader" aria-hidden="true">
+      <div class="page-loader__cup">
+        <img src="assets/svg/cup-backdrop.svg" alt="" style="left:6px;top:12px;width:72px;height:72px;" />
+        <img src="assets/svg/coffee-cup-brew.svg" alt="" style="left:16px;top:30px;width:54px;height:46px;" />
+        <img src="assets/svg/coffee-crema-sheen.svg" alt="" style="left:32px;top:42px;width:18px;height:3.5px;" />
+        <img src="assets/svg/vapour-left.svg" alt="" class="vapour-left" style="left:28px;top:10px;width:8px;height:20px;" />
+        <img src="assets/svg/vapour-center.svg" alt="" class="vapour-center" style="left:36px;top:6px;width:10px;height:24px;" />
+        <img src="assets/svg/vapour-right.svg" alt="" class="vapour-right" style="left:45px;top:11px;width:8px;height:18px;" />
+      </div>
+      <p class="page-loader__wordmark">Roast &amp; Crumb</p>
+    </div>
+    <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+
     <header class="site-nav">
       <a href="index.html" class="brand-wordmark" aria-label="Roast & Crumb Home">
         <span class="coffee-cup-anim" aria-hidden="true">
@@ -34,48 +48,48 @@
         <a href="login.html">Sign In</a>
       </nav>
 
-      <a href="contact.html#visit" class="btn-primary btn-nav-cta">
+      <a href="contact.html#visit" class="btn-primary btn-nav-cta" data-magnetic>
         Find your happy place  ↗
       </a>
     </header>
 
-    <!-- Menu Introduction -->
     <section class="centered-hero">
-      <p class="eyebrow">SIPS, BITES &amp; LITTLE DELIGHTS</p>
-      <h1 class="display-h1" style="font-size: 72px; line-height: 1.12;">
+      <p class="eyebrow" data-reveal>SIPS, BITES &amp; LITTLE DELIGHTS</p>
+      <h1 class="display-h1" style="font-size: 72px; line-height: 1.12;" data-split-lines>
         Made for your<br />“just one more.”
       </h1>
-      <p class="lead-copy">
+      <p class="lead-copy" data-reveal>
         From your first flat white to your last buttery crumb.<br />
         Find your new usual, freshly made every day.
       </p>
     </section>
 
-    <!-- Category Pills -->
     <div class="category-pills">
-      <button type="button" class="pill-tab is-active" data-category-target="coffee-menu">
+      <button type="button" class="pill-tab is-active" data-category-target="coffee-menu" data-magnetic>
         Coffee &amp; drinks
       </button>
-      <button type="button" class="pill-tab" data-category-target="bakery-menu">
+      <button type="button" class="pill-tab" data-category-target="bakery-menu" data-magnetic>
         From the bakery
       </button>
-      <button type="button" class="pill-tab" data-category-target="savoury-menu">
+      <button type="button" class="pill-tab" data-category-target="savoury-menu" data-magnetic>
         Something savoury
       </button>
     </div>
 
-    <!-- Coffee Menu -->
     <section id="coffee-menu" class="section-inner coffee-menu-grid">
-      <img
-        src="assets/img/house-coffee-closeup.png"
-        alt="House coffee close-up"
-        class="coffee-menu-photo"
-      />
+      <div class="img-zoom-wrap" style="border-radius: 120px; flex-shrink: 0;" data-clip-reveal>
+        <img
+          src="assets/img/house-coffee-closeup.png"
+          alt="House coffee close-up"
+          class="coffee-menu-photo"
+          data-parallax="0.1"
+        />
+      </div>
       <div class="coffee-list">
-        <p class="eyebrow">BREWED WITH CARE</p>
-        <h2 class="display-h2" style="font-size: 44px;">Your cup of good.</h2>
+        <p class="eyebrow" data-reveal>BREWED WITH CARE</p>
+        <h2 class="display-h2" style="font-size: 44px;" data-split-lines>Your cup of good.</h2>
 
-        <div class="menu-item-row">
+        <div class="menu-item-row" data-reveal>
           <div class="menu-item-row__top">
             <span class="menu-item-row__name">Espresso</span>
             <span class="menu-item-row__price">$3.00</span>
@@ -83,7 +97,7 @@
           <p class="fav-card__desc">Small, bold, and beautifully balanced.</p>
         </div>
 
-        <div class="menu-item-row">
+        <div class="menu-item-row" data-reveal>
           <div class="menu-item-row__top">
             <span class="menu-item-row__name">Flat white</span>
             <span class="menu-item-row__price">$4.25</span>
@@ -91,7 +105,7 @@
           <p class="fav-card__desc">Velvety microfoam. A double shot of joy.</p>
         </div>
 
-        <div class="menu-item-row">
+        <div class="menu-item-row" data-reveal>
           <div class="menu-item-row__top">
             <span class="menu-item-row__name">The house latte</span>
             <span class="menu-item-row__price">$4.50</span>
@@ -99,7 +113,7 @@
           <p class="fav-card__desc">Our signature espresso meets silky steamed milk.</p>
         </div>
 
-        <div class="menu-item-row">
+        <div class="menu-item-row" data-reveal>
           <div class="menu-item-row__top">
             <span class="menu-item-row__name">Cappuccino</span>
             <span class="menu-item-row__price">$4.50</span>
@@ -107,7 +121,7 @@
           <p class="fav-card__desc">A familiar favourite with a cloud-like finish.</p>
         </div>
 
-        <div class="menu-item-row">
+        <div class="menu-item-row" data-reveal>
           <div class="menu-item-row__top">
             <span class="menu-item-row__name">Cold brew</span>
             <span class="menu-item-row__price">$4.75</span>
@@ -115,7 +129,7 @@
           <p class="fav-card__desc">Slow-steeped, smooth, and worth the wait.</p>
         </div>
 
-        <div class="menu-item-row">
+        <div class="menu-item-row" data-reveal>
           <div class="menu-item-row__top">
             <span class="menu-item-row__name">Matcha latte</span>
             <span class="menu-item-row__price">$5.00</span>
@@ -123,28 +137,29 @@
           <p class="fav-card__desc">Earthy ceremonial matcha, softly sweet.</p>
         </div>
 
-        <div style="font-size: 12px; line-height: 1.55; color: var(--ink-muted);">
+        <div style="font-size: 12px; line-height: 1.55; color: var(--ink-muted);" data-reveal>
           <p>Make it yours: oat milk +$0.60 · extra shot +$0.75</p>
           <p>Decaf available. Ask us about seasonal specials.</p>
         </div>
       </div>
     </section>
 
-    <!-- Bakery & Savoury Menu -->
     <section id="bakery-menu" class="band-blush">
       <div class="section-inner" style="display: flex; flex-direction: column; gap: 32px;">
-        <p class="eyebrow">CRUMBS ENCOURAGED</p>
-        <h2 class="display-h2" style="font-size: 44px;">
+        <p class="eyebrow" data-reveal>CRUMBS ENCOURAGED</p>
+        <h2 class="display-h2" style="font-size: 44px;" data-split-lines>
           Flaky. Golden. Gone by noon.
         </h2>
 
         <div class="cards-3">
-          <article class="fav-card" style="gap: 16px;">
-            <img
-              src="assets/img/butter-croissant.png"
-              alt="Butter croissant"
-              class="fav-card__img"
-            />
+          <article class="fav-card" style="gap: 16px;" data-reveal>
+            <div class="img-zoom-wrap" style="border-radius: 28px;" data-clip-reveal>
+              <img
+                src="assets/img/butter-croissant.png"
+                alt="Butter croissant"
+                class="fav-card__img"
+              />
+            </div>
             <div class="menu-item-row__top">
               <h3 class="fav-card__title" style="font-size: 20px;">Butter croissant</h3>
               <span class="fav-card__price">$3.75</span>
@@ -152,12 +167,14 @@
             <p class="fav-card__desc">Many layers. One very happy morning.</p>
           </article>
 
-          <article class="fav-card" style="gap: 16px;">
-            <img
-              src="assets/img/choc-chunk-cookie.png"
-              alt="Chocolate chunk cookie"
-              class="fav-card__img"
-            />
+          <article class="fav-card" style="gap: 16px;" data-reveal>
+            <div class="img-zoom-wrap" style="border-radius: 28px;" data-clip-reveal>
+              <img
+                src="assets/img/choc-chunk-cookie.png"
+                alt="Chocolate chunk cookie"
+                class="fav-card__img"
+              />
+            </div>
             <div class="menu-item-row__top">
               <h3 class="fav-card__title" style="font-size: 20px;">Chocolate chunk cookie</h3>
               <span class="fav-card__price">$3.50</span>
@@ -165,13 +182,15 @@
             <p class="fav-card__desc">Brown butter, dark chocolate, a pinch of salt.</p>
           </article>
 
-          <article class="fav-card" style="gap: 16px;">
-            <img
-              src="assets/img/coffee-croissant.png"
-              alt="Coffee & croissant"
-              class="fav-card__img"
-              style="height: 304px;"
-            />
+          <article class="fav-card" style="gap: 16px;" data-reveal>
+            <div class="img-zoom-wrap" style="border-radius: 28px;" data-clip-reveal>
+              <img
+                src="assets/img/coffee-croissant.png"
+                alt="Coffee & croissant"
+                class="fav-card__img"
+                style="height: 304px;"
+              />
+            </div>
             <div class="menu-item-row__top">
               <h3 class="fav-card__title" style="font-size: 20px;">Coffee &amp; croissant</h3>
               <span class="fav-card__price">$7.50</span>
@@ -181,45 +200,44 @@
         </div>
 
         <div id="savoury-menu" class="savoury-split">
-          <div style="width: 384px; max-width: 100%; display: flex; flex-direction: column; gap: 12px;">
+          <div style="width: 384px; max-width: 100%; display: flex; flex-direction: column; gap: 12px;" data-reveal>
             <h3 class="fav-card__title">More of a savoury person?</h3>
             <p class="fav-card__desc">A little something for a slower lunch.</p>
           </div>
           <div class="savoury-list">
-            <div class="savoury-row">
+            <div class="savoury-row" data-reveal>
               <span>Tomato &amp; mozzarella toastie</span>
               <span>$8.50</span>
             </div>
-            <div class="savoury-row">
+            <div class="savoury-row" data-reveal>
               <span>Cheddar &amp; caramelised onion croissant</span>
               <span>$6.75</span>
             </div>
-            <div class="savoury-row">
+            <div class="savoury-row" data-reveal>
               <span>Seasonal soup with sourdough</span>
               <span>$7.50</span>
             </div>
           </div>
         </div>
 
-        <p style="font-size: 12px; line-height: 1.55; color: var(--ink-muted);">
+        <p style="font-size: 12px; line-height: 1.55; color: var(--ink-muted);" data-reveal>
           Please tell our team about allergies before ordering. Plant-based milk is available. Prices are sample menu pricing.
         </p>
       </div>
     </section>
 
-    <!-- Pairing Banner -->
     <section class="band-red">
       <div class="band-red__inner" style="padding-top: 64px; padding-bottom: 64px;">
         <div style="display: flex; flex-direction: column; gap: 16px;">
-          <p class="eyebrow" style="color: var(--bg-cream);">BETTER TOGETHER</p>
-          <h2 class="display-h2" style="color: var(--bg-cream);">
+          <p class="eyebrow" style="color: var(--bg-cream);" data-reveal>BETTER TOGETHER</p>
+          <h2 class="display-h2" style="color: var(--bg-cream);" data-split-lines>
             Coffee loves company.
           </h2>
-          <p style="font-size: 16px; line-height: 1.55;">
+          <p style="font-size: 16px; line-height: 1.55;" data-reveal>
             Bring a friend. We’ll bring the good stuff.
           </p>
         </div>
-        <a href="contact.html#visit" class="btn-light">Find us &amp; pop in  ↗</a>
+        <a href="contact.html#visit" class="btn-light" data-magnetic>Find us &amp; pop in  ↗</a>
       </div>
     </section>
 
@@ -260,6 +278,9 @@
       </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

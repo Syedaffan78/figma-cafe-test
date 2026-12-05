@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Roast &amp; Crumb · Contact</title>
+    <link rel="icon" type="image/svg+xml" href="assets/svg/cup-backdrop.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,6 +14,19 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div id="page-loader" class="page-loader" aria-hidden="true">
+      <div class="page-loader__cup">
+        <img src="assets/svg/cup-backdrop.svg" alt="" style="left:6px;top:12px;width:72px;height:72px;" />
+        <img src="assets/svg/coffee-cup-brew.svg" alt="" style="left:16px;top:30px;width:54px;height:46px;" />
+        <img src="assets/svg/coffee-crema-sheen.svg" alt="" style="left:32px;top:42px;width:18px;height:3.5px;" />
+        <img src="assets/svg/vapour-left.svg" alt="" class="vapour-left" style="left:28px;top:10px;width:8px;height:20px;" />
+        <img src="assets/svg/vapour-center.svg" alt="" class="vapour-center" style="left:36px;top:6px;width:10px;height:24px;" />
+        <img src="assets/svg/vapour-right.svg" alt="" class="vapour-right" style="left:45px;top:11px;width:8px;height:18px;" />
+      </div>
+      <p class="page-loader__wordmark">Roast &amp; Crumb</p>
+    </div>
+    <div id="page-curtain" class="page-curtain" aria-hidden="true"></div>
+
     <header class="site-nav">
       <a href="index.html" class="brand-wordmark" aria-label="Roast & Crumb Home">
         <span class="coffee-cup-anim" aria-hidden="true">
@@ -34,36 +48,37 @@
         <a href="login.html">Sign In</a>
       </nav>
 
-      <a href="#visit" class="btn-primary btn-nav-cta">
+      <a href="#visit" class="btn-primary btn-nav-cta" data-magnetic>
         Find your happy place  ↗
       </a>
     </header>
 
-    <!-- Contact Hero -->
     <section class="centered-hero">
-      <p class="eyebrow">COME FOR THE COFFEE. STAY FOR THE COMPANY.</p>
-      <h1 class="display-h1" style="line-height: 1.12;">
+      <p class="eyebrow" data-reveal>COME FOR THE COFFEE. STAY FOR THE COMPANY.</p>
+      <h1 class="display-h1" style="line-height: 1.12;" data-split-lines>
         Hey, neighbour.<br />Come on in.
       </h1>
-      <p class="lead-copy">
+      <p class="lead-copy" data-reveal>
         Your usual table is waiting. Here’s where to find us.
       </p>
     </section>
 
-    <!-- Visit Details -->
     <section id="visit" class="band-blush">
       <div class="section-inner story-split" style="gap: 64px; padding-top: 64px; padding-bottom: 64px;">
-        <img
-          src="assets/img/neighbourhood-cafe.png"
-          alt="The neighbourhood cafe"
-          class="contact-visit-img"
-        />
+        <div class="img-zoom-wrap" style="border-radius: 100px; flex-shrink: 0;" data-clip-reveal>
+          <img
+            src="assets/img/neighbourhood-cafe.png"
+            alt="The neighbourhood cafe"
+            class="contact-visit-img"
+            data-parallax="0.1"
+          />
+        </div>
         <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 26px; max-width: 500px;">
-          <p class="eyebrow">A LITTLE CORNER OF GOOD</p>
-          <h2 class="display-h2" style="font-size: 40px;">
+          <p class="eyebrow" data-reveal>A LITTLE CORNER OF GOOD</p>
+          <h2 class="display-h2" style="font-size: 40px;" data-split-lines>
             Find your happy place.
           </h2>
-          <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; flex-direction: column; gap: 8px;" data-reveal>
             <p style="font-weight: 700; font-size: 19px; line-height: 1.6;">
               Roast &amp; Crumb
             </p>
@@ -72,7 +87,7 @@
               Portland, OR 97205
             </p>
           </div>
-          <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; flex-direction: column; gap: 8px;" data-reveal>
             <p style="font-weight: 700; font-size: 19px; line-height: 1.6;">
               The good hours
             </p>
@@ -86,41 +101,42 @@
             target="_blank"
             rel="noopener noreferrer"
             class="btn-primary"
+            data-magnetic
           >
             Get directions  ↗
           </a>
-          <p style="font-size: 11px; line-height: 1.6; color: var(--ink-muted);">
+          <p style="font-size: 11px; line-height: 1.6; color: var(--ink-muted);" data-reveal>
             Illustrative location and hours for this website concept.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Contact Form -->
     <section
       class="section-inner"
       style="display: flex; align-items: flex-start; gap: 100px; flex-wrap: wrap; padding-top: 88px; padding-bottom: 88px;"
     >
       <div style="width: 440px; max-width: 100%; display: flex; flex-direction: column; gap: 24px;">
-        <p class="eyebrow">LET’S HAVE A CHAT</p>
-        <h2 class="display-h2" style="font-size: 48px;">
+        <p class="eyebrow" data-reveal>LET’S HAVE A CHAT</p>
+        <h2 class="display-h2" style="font-size: 48px;" data-split-lines>
           Good things<br />start with hello.
         </h2>
-        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;">
+        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;" data-reveal>
           A question, a celebration, or just a little love note? We’d love to hear from you.
         </p>
         <a
           href="mailto:hello@roastandcrumb.example"
           style="font-weight: 700; font-size: 16px; color: var(--accent-red);"
+          data-reveal
         >
           hello@roastandcrumb.example
         </a>
-        <p class="fav-card__desc" style="line-height: 1.6;">
+        <p class="fav-card__desc" style="line-height: 1.6;" data-reveal>
           For group visits and special requests, drop us a note. We’ll get back to you within two working days.
         </p>
       </div>
 
-      <form id="contact-form" class="contact-form-card">
+      <form id="contact-form" class="contact-form-card" data-reveal>
         <div class="form-row-2">
           <div class="form-field">
             <label for="first-name" class="form-label">First name</label>
@@ -181,45 +197,44 @@
         </p>
 
         <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
-          <button type="submit" class="btn-primary">Send a little hello  ↗</button>
+          <button type="submit" class="btn-primary" data-magnetic>Send a little hello  ↗</button>
           <p id="contact-feedback" class="form-feedback" aria-live="polite"></p>
         </div>
       </form>
     </section>
 
-    <!-- FAQ -->
     <section class="band-blush">
       <div
         class="section-inner"
         style="display: flex; align-items: flex-start; gap: 100px; flex-wrap: wrap;"
       >
         <div style="width: 440px; max-width: 100%; display: flex; flex-direction: column; gap: 16px;">
-          <p class="eyebrow">BEFORE YOU POP BY</p>
-          <h2 class="display-h2" style="font-size: 42px;">
+          <p class="eyebrow" data-reveal>BEFORE YOU POP BY</p>
+          <h2 class="display-h2" style="font-size: 42px;" data-split-lines>
             A few little<br />things to know.
           </h2>
         </div>
 
         <div style="flex: 1; min-width: 280px; display: flex; flex-direction: column; gap: 24px;">
-          <div class="faq-item">
+          <div class="faq-item" data-reveal>
             <p style="font-weight: 700; font-size: 18px;">Do I need a reservation?</p>
             <p class="fav-card__desc" style="line-height: 1.6;">
               No booking needed. Just pop in and make yourself at home. For a larger group, send us a message first.
             </p>
           </div>
-          <div class="faq-item">
+          <div class="faq-item" data-reveal>
             <p style="font-weight: 700; font-size: 18px;">Do you have plant-based options?</p>
             <p class="fav-card__desc" style="line-height: 1.6;">
               Absolutely. Ask us about plant-based milks and the day’s bakery options. Please mention any allergies to our team.
             </p>
           </div>
-          <div class="faq-item">
+          <div class="faq-item" data-reveal>
             <p style="font-weight: 700; font-size: 18px;">Can I bring my dog?</p>
             <p class="fav-card__desc" style="line-height: 1.6;">
               Well-behaved four-legged friends are welcome in our outdoor seating area.
             </p>
           </div>
-          <div class="faq-item">
+          <div class="faq-item" data-reveal>
             <p style="font-weight: 700; font-size: 18px;">Can I work from the café?</p>
             <p class="fav-card__desc" style="line-height: 1.6;">
               Of course. Settle in with a coffee and your laptop. We just ask you to be mindful of busy periods.
@@ -266,6 +281,9 @@
       </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
     <script src="app.js"></script>
   </body>
 </html>
