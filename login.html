@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roast &amp; Crumb · Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="login-viewport">
+      <main class="login-phone-frame">
+        <div class="login-brand-header">
+          <div class="login-cup-anim" aria-hidden="true">
+            <img src="assets/svg/cup-backdrop.svg" alt="" class="l-backdrop" />
+            <img src="assets/svg/coffee-cup-brew.svg" alt="" class="l-brew" />
+            <img src="assets/svg/coffee-crema-sheen.svg" alt="" class="l-crema" />
+            <img src="assets/svg/vapour-left.svg" alt="" class="l-vap-l" />
+            <img src="assets/svg/vapour-center.svg" alt="" class="l-vap-c" />
+            <img src="assets/svg/vapour-right.svg" alt="" class="l-vap-r" />
+          </div>
+          <h1 class="login-brand-title">Roast &amp; Crumb</h1>
+          <p class="login-brand-sub">Sign in to order ahead and collect rewards.</p>
+        </div>
+
+        <form id="login-form" class="login-card">
+          <div class="form-field" style="gap: 8px;">
+            <label for="login-email" class="form-label" style="font-weight: 600;">
+              Email
+            </label>
+            <div class="login-input-wrap">
+              <img src="assets/svg/email-icon.svg" alt="" />
+              <input
+                id="login-email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-field" style="gap: 8px;">
+            <label for="login-password" class="form-label" style="font-weight: 600;">
+              Password
+            </label>
+            <div class="login-input-wrap">
+              <img src="assets/svg/password-icon.svg" alt="" />
+              <input
+                id="login-password"
+                type="password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end;">
+            <a
+              href="contact.html"
+              style="font-weight: 600; font-size: 13px; color: var(--accent-red);"
+            >
+              Forgot password?
+            </a>
+          </div>
+
+          <button type="submit" class="login-btn-signin">Sign In</button>
+
+          <a href="index.html" class="login-btn-guest">Continue as Guest</a>
+
+          <p id="login-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+
+        <div style="display: flex; gap: 6px; font-size: 14px; line-height: 20px;">
+          <span style="color: var(--ink-muted);">New to Roast &amp; Crumb?</span>
+          <a href="contact.html" style="font-weight: 700; color: var(--accent-red);">
+            Create account
+          </a>
+        </div>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

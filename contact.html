@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roast &amp; Crumb · Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <a href="index.html" class="brand-wordmark" aria-label="Roast & Crumb Home">
+        <span class="coffee-cup-anim" aria-hidden="true">
+          <img src="assets/svg/cup-backdrop.svg" alt="" class="cup-backdrop" />
+          <img src="assets/svg/coffee-cup-brew.svg" alt="" class="cup-brew" />
+          <img src="assets/svg/coffee-crema-sheen.svg" alt="" class="cup-crema" />
+          <img src="assets/svg/vapour-left.svg" alt="" class="vapour-left" />
+          <img src="assets/svg/vapour-center.svg" alt="" class="vapour-center" />
+          <img src="assets/svg/vapour-right.svg" alt="" class="vapour-right" />
+        </span>
+        <span class="brand-wordmark__text">Roast &amp; Crumb</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="is-active">Contact</a>
+        <a href="login.html">Sign In</a>
+      </nav>
+
+      <a href="#visit" class="btn-primary btn-nav-cta">
+        Find your happy place  ↗
+      </a>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="centered-hero">
+      <p class="eyebrow">COME FOR THE COFFEE. STAY FOR THE COMPANY.</p>
+      <h1 class="display-h1" style="line-height: 1.12;">
+        Hey, neighbour.<br />Come on in.
+      </h1>
+      <p class="lead-copy">
+        Your usual table is waiting. Here’s where to find us.
+      </p>
+    </section>
+
+    <!-- Visit Details -->
+    <section id="visit" class="band-blush">
+      <div class="section-inner story-split" style="gap: 64px; padding-top: 64px; padding-bottom: 64px;">
+        <img
+          src="assets/img/neighbourhood-cafe.png"
+          alt="The neighbourhood cafe"
+          class="contact-visit-img"
+        />
+        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 26px; max-width: 500px;">
+          <p class="eyebrow">A LITTLE CORNER OF GOOD</p>
+          <h2 class="display-h2" style="font-size: 40px;">
+            Find your happy place.
+          </h2>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <p style="font-weight: 700; font-size: 19px; line-height: 1.6;">
+              Roast &amp; Crumb
+            </p>
+            <p style="color: var(--ink-muted); font-size: 16px; line-height: 1.6;">
+              24 Baker Lane<br />
+              Portland, OR 97205
+            </p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <p style="font-weight: 700; font-size: 19px; line-height: 1.6;">
+              The good hours
+            </p>
+            <p style="color: var(--ink-muted); font-size: 16px; line-height: 1.6;">
+              Monday–Friday &nbsp;&nbsp;&nbsp;&nbsp;7:00am–6:00pm<br />
+              Saturday–Sunday &nbsp;8:00am–5:00pm
+            </p>
+          </div>
+          <a
+            href="https://maps.google.com/?q=Portland,OR"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+          >
+            Get directions  ↗
+          </a>
+          <p style="font-size: 11px; line-height: 1.6; color: var(--ink-muted);">
+            Illustrative location and hours for this website concept.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section
+      class="section-inner"
+      style="display: flex; align-items: flex-start; gap: 100px; flex-wrap: wrap; padding-top: 88px; padding-bottom: 88px;"
+    >
+      <div style="width: 440px; max-width: 100%; display: flex; flex-direction: column; gap: 24px;">
+        <p class="eyebrow">LET’S HAVE A CHAT</p>
+        <h2 class="display-h2" style="font-size: 48px;">
+          Good things<br />start with hello.
+        </h2>
+        <p class="lead-copy" style="font-size: 17px; line-height: 1.6;">
+          A question, a celebration, or just a little love note? We’d love to hear from you.
+        </p>
+        <a
+          href="mailto:hello@roastandcrumb.example"
+          style="font-weight: 700; font-size: 16px; color: var(--accent-red);"
+        >
+          hello@roastandcrumb.example
+        </a>
+        <p class="fav-card__desc" style="line-height: 1.6;">
+          For group visits and special requests, drop us a note. We’ll get back to you within two working days.
+        </p>
+      </div>
+
+      <form id="contact-form" class="contact-form-card">
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="first-name" class="form-label">First name</label>
+            <input
+              id="first-name"
+              type="text"
+              class="form-input"
+              placeholder="Your first name"
+              required
+            />
+          </div>
+          <div class="form-field">
+            <label for="last-name" class="form-label">Last name</label>
+            <input
+              id="last-name"
+              type="text"
+              class="form-input"
+              placeholder="Your last name"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="contact-email" class="form-label">Email address</label>
+          <input
+            id="contact-email"
+            type="email"
+            class="form-input"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="topic" class="form-label">What’s on your mind?</label>
+          <select id="topic" class="form-input">
+            <option>General enquiry</option>
+            <option>Group visit</option>
+            <option>Special celebration</option>
+            <option>Just saying hello</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="message" class="form-label">Your message</label>
+          <textarea
+            id="message"
+            class="form-input"
+            style="min-height: 150px; resize: vertical;"
+            placeholder="Tell us a little more…"
+            required
+          ></textarea>
+        </div>
+
+        <p style="font-size: 11px; line-height: 1.6; color: var(--ink-muted);">
+          By sending, you agree to our privacy policy. Your details stay with us.
+        </p>
+
+        <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+          <button type="submit" class="btn-primary">Send a little hello  ↗</button>
+          <p id="contact-feedback" class="form-feedback" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- FAQ -->
+    <section class="band-blush">
+      <div
+        class="section-inner"
+        style="display: flex; align-items: flex-start; gap: 100px; flex-wrap: wrap;"
+      >
+        <div style="width: 440px; max-width: 100%; display: flex; flex-direction: column; gap: 16px;">
+          <p class="eyebrow">BEFORE YOU POP BY</p>
+          <h2 class="display-h2" style="font-size: 42px;">
+            A few little<br />things to know.
+          </h2>
+        </div>
+
+        <div style="flex: 1; min-width: 280px; display: flex; flex-direction: column; gap: 24px;">
+          <div class="faq-item">
+            <p style="font-weight: 700; font-size: 18px;">Do I need a reservation?</p>
+            <p class="fav-card__desc" style="line-height: 1.6;">
+              No booking needed. Just pop in and make yourself at home. For a larger group, send us a message first.
+            </p>
+          </div>
+          <div class="faq-item">
+            <p style="font-weight: 700; font-size: 18px;">Do you have plant-based options?</p>
+            <p class="fav-card__desc" style="line-height: 1.6;">
+              Absolutely. Ask us about plant-based milks and the day’s bakery options. Please mention any allergies to our team.
+            </p>
+          </div>
+          <div class="faq-item">
+            <p style="font-weight: 700; font-size: 18px;">Can I bring my dog?</p>
+            <p class="fav-card__desc" style="line-height: 1.6;">
+              Well-behaved four-legged friends are welcome in our outdoor seating area.
+            </p>
+          </div>
+          <div class="faq-item">
+            <p style="font-weight: 700; font-size: 18px;">Can I work from the café?</p>
+            <p class="fav-card__desc" style="line-height: 1.6;">
+              Of course. Settle in with a coffee and your laptop. We just ask you to be mindful of busy periods.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="footer-cols">
+          <div class="footer-brand">
+            <p class="footer-brand__title">Roast &amp; Crumb</p>
+            <p style="font-size: 16px; line-height: 1.45;">
+              Good coffee. Great crumbs. Better company.
+            </p>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col__label">COME ON IN</p>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our menu</a>
+            <a href="about.html">Our story</a>
+            <a href="contact.html">Visit &amp; contact</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col__label">LET’S TALK</p>
+            <a href="mailto:hello@roastandcrumb.example">
+              hello@roastandcrumb.example
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+              Instagram  ↗
+            </a>
+            <p>
+              Monday–Friday &nbsp;7am–6pm<br />
+              Saturday–Sunday &nbsp;8am–5pm
+            </p>
+          </div>
+        </div>
+        <div class="footer-baseline">
+          <p>© 2026 Roast &amp; Crumb. Made for the little moments.</p>
+          <p>Privacy policy &nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp; Accessibility</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
